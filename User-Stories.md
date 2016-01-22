@@ -1,5 +1,5 @@
 Card: As a player, I want the ability to deal four new cards so that I can continue to play Aces Up<br>
-Conversation: The deck is a 52 card standard deck.<br>
+Conversation: The deck is a 52 card standard deck with a random arrangement of cards.<br>
 Confirmation: When the Deal button is clicked, it should deal four new cards each into a new column that have not already been seen during that game.<br>
 
 Card: As a player, I want to be able to move cards around the table so I can match them with cards of the same suite.<br>
