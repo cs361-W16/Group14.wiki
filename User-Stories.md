@@ -11,7 +11,5 @@ Conversation: The user should gain a point for every card that was sent to the d
 Confirmation: The user can see that they have gained a point for each card that was sent to the discard pile.<br>
 
 Card: As a player, I want the ability to quickly reset so I can play another game.
-
 Conversation: The user should have the option to reset the game without exiting.
-
 Confirmation: The user hits a button and the game is reset.
